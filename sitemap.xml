@@ -8,4 +8,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://playwatch.app/calendrier"/><xhtml:link rel="alternate" hreflang="en" href="https://playwatch.app/en/calendar"/><xhtml:link rel="alternate" hreflang="x-default" href="https://playwatch.app/en/calendar"/></url>
   <url><loc>https://playwatch.app/en/calendar</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://playwatch.app/calendrier"/><xhtml:link rel="alternate" hreflang="en" href="https://playwatch.app/en/calendar"/><xhtml:link rel="alternate" hreflang="x-default" href="https://playwatch.app/en/calendar"/></url>
+  <url><loc>https://playwatch.app/confidentialite</loc></url>
+  <url><loc>https://playwatch.app/en/privacy</loc></url>
 </urlset>

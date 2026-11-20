@@ -16,11 +16,6 @@
       "source": "/app",
       "destination": "https://gaelbodevin-bit.github.io/bobine/",
       "permanent": false
-    },
-    {
-      "source": "/confidentialite",
-      "destination": "https://gaelbodevin-bit.github.io/bobine/privacy.html",
-      "permanent": false
     }
   ],
   "headers": [
