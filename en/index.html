@@ -140,7 +140,7 @@ section.games{border-top:1px solid #ffc83d40;background:radial-gradient(120% 80%
     <img src="/icon-192.png" alt="">
     <b>Playwatch</b>
     <a class="lng" href="/" hreflang="fr" lang="fr">Français</a>
-    <a class="app" href="https://gaelbodevin-bit.github.io/bobine/">Open the web app →</a>
+    <a class="app" href="https://app.playwatch.app/">Open the web app →</a>
   </header>
 
   <div class="invite" id="invite" role="status"><div><b>A friend invited you to Playwatch 🎁</b><p>Install the app, create your account, then enter this code in <b>Profile → Invite friends</b>.</p></div><code id="invcode"></code><button type="button" id="invcopy">Copy</button></div>
@@ -266,15 +266,15 @@ var PLAY_URL = "https://play.google.com/store/apps/details?id=com.bluecellproduc
 (function () {
   var icon = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7L3.6 2.3zm10.9 11.1 2.6 2.6-11.2 6.4 8.6-9zm3.6-4 2.8 1.6c.8.5.8 1.6 0 2.1l-2.9 1.6-2.8-2.7 2.9-2.6zM5.9 1.6l11.2 6.4-2.6 2.6-8.6-9z"/></svg>';
   var html = PLAY_LIVE
-    ? '<a class="btn pri" href="' + PLAY_URL + '">' + icon + 'Get it on Google Play</a><a class="btn ghost" href="https://gaelbodevin-bit.github.io/bobine/">Web version</a>'
-    : '<span class="btn soon">' + icon + 'Coming soon to Google Play</span><a class="btn ghost" href="https://gaelbodevin-bit.github.io/bobine/">Try the web version</a>';
+    ? '<a class="btn pri" href="' + PLAY_URL + '">' + icon + 'Get it on Google Play</a><a class="btn ghost" href="https://app.playwatch.app/">Web version</a>'
+    : '<span class="btn soon">' + icon + 'Coming soon to Google Play</span><a class="btn ghost" href="https://app.playwatch.app/">Try the web version</a>';
   var ref = (location.search.match(/[?&]ref=([A-Za-z0-9]{4,12})/) || [])[1];
   if (ref) {
     ref = ref.toUpperCase();
     document.getElementById("invcode").textContent = ref;
     document.getElementById("invite").classList.add("on");
     document.getElementById("invcopy").onclick = function () { var b = this; (navigator.clipboard ? navigator.clipboard.writeText(ref) : Promise.reject()).then(function () { b.textContent = "Copied ✓"; }).catch(function () { }); };
-    html = html.split("https://gaelbodevin-bit.github.io/bobine/").join("https://gaelbodevin-bit.github.io/bobine/?ref=" + ref)
+    html = html.split("https://app.playwatch.app/").join("https://app.playwatch.app/?ref=" + ref)
                .split(PLAY_URL).join(PLAY_URL.replace("utm_medium%3D", "utm_campaign%3Dref-" + ref + "%26utm_medium%3D"));
   }
   var els = document.querySelectorAll("[data-play]");

@@ -14,7 +14,7 @@
     },
     {
       "source": "/app",
-      "destination": "https://gaelbodevin-bit.github.io/bobine/",
+      "destination": "https://app.playwatch.app/",
       "permanent": false
     }
   ],
